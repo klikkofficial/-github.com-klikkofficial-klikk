@@ -1,0 +1,7 @@
+name = "github-com-klikkofficial-klikk"
+compatibility_date = "2025-01-01"
+compatibility_flags = ["nodejs_compat"]
+main = ".open-next/worker.js"
+
+[observability]
+enabled = true
